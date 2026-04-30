@@ -1,0 +1,9 @@
+.card {
+    @media (min-width: 500px) {
+        max-width: 50%;
+        border-radius: 0.7rem;
+        background: var(--white);
+        padding-top: 1rem;
+        margin-block: 8%;
+    }
+}

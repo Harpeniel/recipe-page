@@ -1,0 +1,54 @@
+.header {
+    margin-bottom: 2rem;
+    img {
+        @media (min-width: 500px) {
+            width: 90%;
+            margin-inline: auto;
+            border-radius: .5rem;
+        }
+    }
+}
+.summary-section__title {
+    color: var(--stone900);
+    font-family: 'Young Serif';
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.summary-section__description {
+    margin-bottom: 2rem;
+}
+.summary-section__details {
+    background: var(--rose50);
+    padding: 1.2rem;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+    h3 {
+        color: var(--rose800);
+        font-size: 1.15rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+
+    }
+    li {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+
+    li::before {
+        content: '';
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        background: var(--rose800);
+        margin-inline-start: 0.3rem;
+        margin-inline-end: 1rem;
+        width: 4px;
+        height: 4px;
+        vertical-align: middle;
+        border-radius: 50%;
+        overflow: hidden;
+    }
+     
+}
+

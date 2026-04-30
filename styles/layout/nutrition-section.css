@@ -1,0 +1,32 @@
+.nutrition-section {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    p {
+        margin-bottom: 0.5rem;
+    }
+    table {
+        width: 100%;
+    }
+    tr {
+        position: relative;
+    }
+    td {
+        padding: 1rem;
+    }
+   
+    tr:not(:last-child)::after {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 0.5px;
+        background: var(--stone600);
+        opacity: .1;
+    }
+    td:nth-child(2) {
+        color: var(--brown800);
+        font-weight: 600;
+    }
+}
